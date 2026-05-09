@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced CPU Scheduling Simulator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+  <h1>Advanced CPU Scheduling Simulator</h1>
+
+  <div class="form-section">
+    <input type="text" id="process" placeholder="Process Name">
+    <input type="number" id="burst" placeholder="Burst Time">
+    <input type="number" id="priority" placeholder="Priority">
+    <button onclick="addProcess()">Add Process</button>
+  </div>
+
+  <div class="button-section">
+    <button onclick="runFCFS()">FCFS</button>
+    <button onclick="runSJF()">SJF</button>
+    <button onclick="runPriority()">Priority</button>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Process</th>
+        <th>Burst Time</th>
+        <th>Priority</th>
+        <th>Waiting Time</th>
+        <th>Turnaround Time</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+
+  <div class="result-box">
+    <h3 id="avgWT"></h3>
+    <h3 id="avgTAT"></h3>
+  </div>
+
+  <canvas id="chart"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
